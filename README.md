@@ -13,20 +13,19 @@ Wikipedia bots do things like:
 - Cross-post deletion notices
 - Generate maintenance lists (e.g. [WikiProject Women in Red red lists](https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Women_in_Red))
 
-## Setup
+## Requirements
 
-```bash
-python -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-```
+- A generally sane command line development environment.
+- [uv](https://docs.astral.sh/uv/)
+
+## Setup
 
 You also need a wiki account and a [bot password](https://www.mediawiki.org/wiki/Manual:Bot_passwords).
 
-1. Create an account on <https://test.wikipedia.org> (or the wiki you want to edit).
-2. Visit `Special:BotPasswords` on that wiki and create a new bot password. Grant it at least *Edit existing pages* and *Create, edit, and move pages*.
+1. Create an account on <https://test.wikipedia.org>.
+2. Visit [`Special:BotPasswords`](https://test.wikipedia.org/w/index.php?title=Special:BotPasswords) and create a new bot password. Grant it *Edit existing pages* and *Create, edit, and move pages*.
 3. Copy `user-config.py.example` to `user-config.py` and fill in your username.
-4. Copy `user-password.py.example` to `user-password.py` and fill in the bot password credentials. **Do not commit this file** — it is in `.gitignore`.
+4. Copy `user-password.py.example` to `user-password.py` and fill in the bot password credentials. **Do not commit this file** — it is in `.gitignore` so it won't be committed automatically.
 
 ## Run
 

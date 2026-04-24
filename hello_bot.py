@@ -1,6 +1,6 @@
 """Append a timestamped hello line to the test wiki sandbox.
 
-Run with:  python hello_bot.py
+Run with:  uv run python hello_bot.py
 """
 
 from datetime import datetime, timezone
