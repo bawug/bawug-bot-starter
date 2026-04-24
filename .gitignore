@@ -1,0 +1,21 @@
+# Secrets — never commit
+user-config.py
+user-password.py
+*.lwp
+throttle.ctrl
+apicache*/
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Editor
+.vscode/
+.idea/
+*.swp
+.DS_Store

@@ -1,0 +1,11 @@
+# Pywikibot configuration — copy to user-config.py and fill in.
+# Docs: https://www.mediawiki.org/wiki/Manual:Pywikibot/user-config.py
+
+family = 'wikipedia'
+mylang = 'test'
+usernames['wikipedia']['test'] = 'YOUR_USERNAME'
+
+password_file = 'user-password.py'
+
+# Be polite. Identify yourself in the User-Agent.
+user_agent_description = 'bawug-bot-starter (workshop demo)'
